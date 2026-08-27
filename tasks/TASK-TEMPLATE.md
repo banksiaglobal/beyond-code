@@ -1,53 +1,53 @@
-# [TASK-ID] Task title
+# [TASK-ID] Название задачи
 
-## Goal
+## Цель
 
-<!-- What outcome is needed, and why? -->
+<!-- Какой результат нужен и зачем? -->
 
-## Context
+## Контекст
 
-<!-- Include only the context needed to understand the task. Do not copy the full chat. -->
+<!-- Только контекст, необходимый для понимания задачи. Не копируй весь разговор. -->
 
-## Completion criteria
+## Критерии завершения
 
-- [ ] The intended outcome is defined.
-- [ ] Significant verification is complete.
-- [ ] `Code Delta` and `Knowledge Delta` have been evaluated.
+- [ ] Нужный результат достигнут.
+- [ ] Существенные проверки выполнены.
+- [ ] `Code Delta` и `Knowledge Delta` оценены.
 
-## Work
+## Что было сделано
 
-<!-- Briefly record important research, decisions, and changes of direction. -->
+<!-- Кратко зафиксируй важные исследования, решения и изменения направления. -->
 
 ## Code Delta
 
-<!-- What changed in the product, and why? If nothing changed, say so. -->
+<!-- Что изменилось в продукте и почему? Если ничего, так и напиши. -->
 
-- None.
+- Нет.
 
 ## Knowledge Delta
 
-<!-- What durable knowledge emerged, and where was it preserved? If no new knowledge emerged, say so. -->
+<!-- Какое устойчивое знание появилось и где оно сохранено? Если нового знания нет, так и напиши. -->
 
-- None.
+- Нет.
 
-## Verification
+## Проверка
 
-| Check | Context or environment | Result | Limitations |
+| Что проверялось | Контекст или окружение | Результат | Ограничения |
 |---|---|---|---|
-| Not performed yet | — | — | — |
+| Пока не проверено | — | — | — |
 
-## Decisions, hypotheses, and corrections
+## Решения, гипотезы и исправления
 
-<!-- Preserve only what will be useful later. Clearly mark disproved and open hypotheses. -->
+<!-- Оставляй только то, что будет полезно позже. Явно отмечай опровергнутые и открытые гипотезы. -->
 
-- None yet.
+- Пока нет.
 
-## Related material
+## Связанные материалы
 
-<!-- Link to code, knowledge, requirements, research, incidents, or other evidence. -->
+<!-- Ссылки на код, знания, требования, исследования, инциденты или другое подтверждение. -->
 
-- None yet.
+- Пока нет.
 
-## Open questions
+## Открытые вопросы
 
-- None yet.
+- Пока нет.
