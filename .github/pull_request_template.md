@@ -1,42 +1,42 @@
-## What changed
+## Что изменилось
 
-Briefly describe the change.
+Кратко опиши изменение.
 
-## Why
+## Зачем
 
-What business, user, or system problem does this change solve?
+Какую бизнес-, пользовательскую или системную проблему решает изменение?
 
-## What we learned
+## Что мы узнали
 
-Include only new durable knowledge that emerged during the work.
+Укажи только новое устойчивое знание, которое появилось во время работы.
 
-- **Business:** Did our understanding of the business, process, role, or rule change?
-- **Structure:** What did we learn about the system and its connections?
-- **Meaning:** What behavior, constraint, or decision became clearer?
-- **Evidence:** What supports these conclusions?
+- **Бизнес:** изменилось ли понимание процесса, роли, правила или ценности?
+- **Structure:** что стало понятнее об устройстве системы и связях?
+- **Meaning:** какое поведение, правило, ограничение или решение стало понятнее?
+- **Evidence:** чем подтверждаются эти выводы?
 
-If no durable knowledge emerged, say so directly.
+Если нового устойчивого знания нет, напиши это прямо.
 
-## What was verified
+## Что было проверено
 
-- [ ] Automated tests
-- [ ] Manual verification
-- [ ] Verification in one or more environments
-- [ ] Data, log, or integration checks
-- [ ] Other evidence
+- [ ] Автоматические тесты
+- [ ] Ручная проверка
+- [ ] Проверка в одном или нескольких окружениях
+- [ ] Проверка данных, логов или интеграции
+- [ ] Другое подтверждение
 
-Briefly describe only the checks that were actually performed.
+Кратко опиши только те проверки, которые действительно были выполнены.
 
-## Risks, limitations, and unknowns
+## Риски, ограничения и неизвестное
 
-What remains unverified, intentionally unchanged, deferred, or dependent on a human decision?
+Что осталось непроверенным, намеренно не изменялось, отложено или требует человеческого решения?
 
-## Durable knowledge updates
+## Обновление знаний
 
 - [ ] `BUSINESS.md`
 - [ ] `knowledge/structure.md`
 - [ ] `knowledge/meaning.md`
 - [ ] `knowledge/evidence.md`
-- [ ] Durable knowledge did not change
+- [ ] Устойчивое знание не изменилось
 
-Check only the files that were actually updated.
+Отмечай только то, что действительно изменилось.
