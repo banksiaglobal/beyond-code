@@ -1,35 +1,37 @@
-# Meaning
+# Meaning — Смысл
 
-This file describes why parts of the system exist, what value they support, and which business rules they implement.
+Этот файл отвечает на вопрос: **зачем это существует и что это означает для бизнеса и поведения системы?**
 
-## System capabilities
+Здесь хранятся устойчивые бизнес-правила, смысл функций и важные решения. Не смешивай их с устройством системы или с доказательствами.
 
-| Capability | Purpose | Who receives value |
+## Возможности системы
+
+| Возможность | Зачем существует | Кто получает ценность |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Business rules
+## Бизнес-правила
 
-<!-- State each rule in plain language and link it to supporting evidence in evidence.md. -->
+<!-- Формулируй правила простым языком и при необходимости ссылайся на Evidence. -->
 
-| Rule | Reason | Evidence |
+| Правило | Почему оно существует | Подтверждение |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Important decisions
+## Важные решения
 
-<!-- Preserve decisions whose rationale will affect future work. -->
+<!-- Сохраняй решения, причина которых будет важна при будущих изменениях. -->
 
-| Decision | Why it was made | Consequences |
+| Решение | Почему принято | Последствия |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Unknowns and contradictions
+## Неизвестное и противоречия
 
-- None yet.
+- Пока нет.
 
-## Related documents
+## Связанные документы
 
-- [Coherent business description](../BUSINESS.md)
-- [System structure](structure.md)
-- [Evidence and verification](evidence.md)
+- [Описание бизнеса](../BUSINESS.md)
+- [Structure — структура системы](structure.md)
+- [Evidence — подтверждения и проверки](evidence.md)
