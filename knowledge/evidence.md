@@ -1,33 +1,35 @@
-# Evidence
+# Evidence — Подтверждение
 
-This file records what knowledge about the business and the system is based on: requirements, observations, research, verification, tests, logs, incidents, human corrections, and disproved hypotheses.
+Этот файл отвечает на вопрос: **откуда мы это знаем?**
 
-Do not preserve the entire process. Preserve only what helps someone understand or repeat the verification of an important conclusion.
+Здесь хранится только полезное подтверждение важных выводов: требования, наблюдения, проверки, тесты, логи, инциденты, исследования, человеческие исправления и опровергнутые гипотезы.
 
-## How to record evidence
+Не сохраняй весь процесс исследования. Сохраняй только то, что поможет понять или повторить существенную проверку.
 
-For every entry, include:
+## Как фиксировать подтверждение
 
-- the question being investigated;
-- the source or verification method;
-- the date and context, including the environment when relevant;
-- the observed result;
-- the conclusion supported or disproved;
-- limitations and remaining unknowns;
-- related entries in `BUSINESS.md`, `structure.md`, or `meaning.md`.
+Для каждой существенной записи укажи:
 
-Verification in one environment does not prove behavior in another. When relevant, explicitly state `LOCAL`, `DEV`, `TEST`, `UAT`, `STAGING`, or `LIVE`. For external research, preserve the source link and access date.
+- какой вопрос проверялся;
+- источник или способ проверки;
+- дату и контекст, включая окружение, если это важно;
+- что наблюдалось;
+- какой вывод это подтверждает или опровергает;
+- ограничения проверки и что осталось неизвестным;
+- связанные записи в `BUSINESS.md`, `structure.md` или `meaning.md`.
 
-## Entries
+Проверка в одном окружении не доказывает поведение в другом. Когда это важно, явно указывай `LOCAL`, `DEV`, `TEST`, `UAT`, `STAGING` или `LIVE`. Для внешнего исследования сохраняй ссылку на источник и дату обращения.
 
-<!-- Copy the block below for each significant piece of evidence. -->
+## Записи
 
-### YYYY-MM-DD — short title
+<!-- Копируй блок ниже для каждого существенного подтверждения. -->
 
-- **Question:** Not specified yet.
-- **Source or verification:** Not specified yet.
-- **Context or environment:** Not specified yet.
-- **Observation:** Not documented yet.
-- **Conclusion:** Not reached yet.
-- **Limitations:** Not documented yet.
-- **Related knowledge:** None yet.
+### YYYY-MM-DD — короткое название
+
+- **Вопрос:** Пока не указан.
+- **Источник или проверка:** Пока не указаны.
+- **Контекст или окружение:** Пока не указаны.
+- **Наблюдение:** Пока не описано.
+- **Вывод:** Пока не сделан.
+- **Ограничения:** Пока не описаны.
+- **Связанные знания:** Пока нет.
