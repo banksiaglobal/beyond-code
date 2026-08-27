@@ -1,55 +1,55 @@
-# Business
+# Бизнес
 
-This file is the central living description of the business. Update it only when new durable understanding emerges.
+Этот файл — центральное живое описание бизнеса. Обновляй его только тогда, когда появилось новое устойчивое понимание.
 
-## What the business does
+## Что делает бизнес
 
-<!-- Briefly describe the business activity and the boundaries of the area covered here. -->
+<!-- Кратко опиши деятельность бизнеса и границы области, которую покрывает этот репозиторий. -->
 
-Not documented yet.
+Пока не описано.
 
-## Value
+## Ценность
 
-<!-- What value does a customer or another participant receive? -->
+<!-- Какую ценность получает клиент или другой участник? -->
 
-Not documented yet.
+Пока не описано.
 
-## Participants
+## Участники
 
-<!-- Who participates in the business and what role do they play? -->
+<!-- Кто участвует в бизнесе и какую роль выполняет? -->
 
-| Participant | Role | Goal or responsibility |
+| Участник | Роль | Цель или ответственность |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Processes
+## Процессы
 
-<!-- Describe the main processes from trigger to outcome. -->
+<!-- Опиши основные процессы от события-триггера до результата. -->
 
-| Process | Trigger | Outcome | Participants |
+| Процесс | Триггер | Результат | Участники |
 |---|---|---|---|
-| Not identified yet | — | — | — |
+| Пока не определено | — | — | — |
 
-## Rules and constraints
+## Правила и ограничения
 
-<!-- Add only durable business rules and significant constraints. -->
+<!-- Добавляй только устойчивые бизнес-правила и существенные ограничения. -->
 
-- Not documented yet.
+- Пока не описано.
 
-## Terms
+## Термины
 
-| Term | Meaning |
+| Термин | Значение |
 |---|---|
-| Not identified yet | — |
+| Пока не определено | — |
 
-## Open questions
+## Открытые вопросы
 
-<!-- Keep only important unknowns or contradictions here. Do not present them as facts. -->
+<!-- Здесь должны оставаться только важные неизвестные или противоречия. Не выдавай их за факты. -->
 
-- None yet.
+- Пока нет.
 
-## Related knowledge
+## Связанные знания
 
-- [System structure](knowledge/structure.md)
-- [Meaning and business rules](knowledge/meaning.md)
-- [Evidence and verification](knowledge/evidence.md)
+- [Структура системы](knowledge/structure.md)
+- [Смысл и правила](knowledge/meaning.md)
+- [Подтверждения и проверки](knowledge/evidence.md)
