@@ -1,93 +1,76 @@
 # Beyond Code
 
-> Develop code. Preserve what you learn.
+> Разрабатывай код. Сохраняй то, что узнал.
 
-## The problem
+## Проблема
 
-After a task is completed, usually only the code remains. Discussions, research, verification, hypotheses, and decisions that led to the result are lost. The next team or the next Codex session has to reconstruct that context from scratch.
+После завершения задачи обычно остаётся только код. Обсуждения, исследования, проверки, гипотезы и решения исчезают, и следующему человеку или AI приходится восстанавливать контекст заново.
 
-## The solution
+## Идея
 
-Keep useful knowledge about the system and the business alongside the code. Every substantial task can produce two results:
+У существенной задачи может быть два результата:
 
 ```text
 Code Delta
 Knowledge Delta
 ```
 
-- **Code Delta** — a change to the product.
-- **Knowledge Delta** — new durable understanding that will help with future work.
+- **Code Delta** — изменение продукта.
+- **Knowledge Delta** — новое устойчивое понимание бизнеса или системы, которое пригодится позже.
 
-The main cumulative result is a living description of the business in [`BUSINESS.md`](BUSINESS.md).
+Не каждая задача обязана давать `Knowledge Delta`. Если нового полезного знания нет, ничего придумывать не нужно.
 
-## How it works
+## Минимальная модель знаний
 
-```text
-Task discussion
-+ research
-+ tests and verification
-+ decisions
-→ code + knowledge
-```
+Знание хранится в трёх простых корзинах:
 
-Knowledge is represented in three simple forms:
+- **Structure** — что существует в системе и как это связано: [`knowledge/structure.md`](knowledge/structure.md).
+- **Meaning** — зачем это существует, какое поведение и какие правила реализует: [`knowledge/meaning.md`](knowledge/meaning.md).
+- **Evidence** — откуда мы это знаем, где это проверялось и каковы границы уверенности: [`knowledge/evidence.md`](knowledge/evidence.md).
 
-- **Structure** — what exists in the system and how it is connected. Stored in [`knowledge/structure.md`](knowledge/structure.md).
-- **Meaning** — why it exists and which business rules it implements. Stored in [`knowledge/meaning.md`](knowledge/meaning.md).
-- **Evidence** — what the knowledge is based on and where it was verified. Stored in [`knowledge/evidence.md`](knowledge/evidence.md).
+[`BUSINESS.md`](BUSINESS.md) хранит целостное текущее описание бизнеса. Это не четвёртая корзина, а человекочитаемая карта наиболее важного устойчивого понимания.
 
-[`tasks/TASK-TEMPLATE.md`](tasks/TASK-TEMPLATE.md) provides a concise record of a substantial task. [`AGENTS.md`](AGENTS.md) tells Codex how to work with this knowledge.
-
-The [pull request template](.github/pull_request_template.md) shows both what changed in the code and what the team learned about the business and the system while making the change.
-
-## How to use it
-
-1. Copy the template into a project.
-2. Connect Codex through `AGENTS.md`.
-3. Work on tasks as usual: discuss, research, change code, and verify the result.
-4. After a substantial task, identify the `Code Delta` and `Knowledge Delta`.
-5. Preserve only knowledge that will be useful in the future.
-6. Update `BUSINESS.md` only when new durable business understanding emerges.
-
-## What not to preserve
-
-- the full chat;
-- noise and temporary thoughts;
-- unverified assumptions presented as facts;
-- unnecessary documentation with no future value.
-
-Unknown or conflicting facts may be preserved when they matter, but they must be clearly marked as unknown or requiring verification.
-
-## Practical value (ROI)
-
-- fewer repeated explanations for people and Codex;
-- fewer tokens spent rebuilding context;
-- less time spent repeating investigations;
-- faster onboarding for new contributors;
-- knowledge survives beyond individual tasks;
-- previous investigations can be reused;
-- less drift in the shared understanding of the system.
-
-In short:
+## Как использовать
 
 ```text
-less context → fewer tokens → faster development
+задача
++ исследование
++ проверка
++ решения
+→ Code Delta + Knowledge Delta
 ```
 
-## Working with external instructions
+1. Скопируй эту оснастку в проект.
+2. Подключи AI через `AGENTS.md`.
+3. Работай над задачей как обычно.
+4. После существенной работы оцени `Code Delta` и `Knowledge Delta`.
+5. Сохрани только то знание, которое действительно пригодится в будущем.
+6. Не дублируй знания между корзинами.
+7. Явно отличай факты, гипотезы, подтверждения и неизвестное.
 
-Sometimes a task includes an additional prompt block. It may be embedded in a document or temporarily extend Codex's behavior.
+Для крупных задач можно использовать [`tasks/TASK-TEMPLATE.md`](tasks/TASK-TEMPLATE.md). PR-шаблон помогает не забыть проверить, появилось ли новое устойчивое знание.
 
-First, analyze the instruction and integrate it carefully into the existing document:
+## Чего здесь намеренно нет
+
+Это базовая модель накопления знаний, а не knowledge-management framework.
+
+Здесь нет обязательных схем, генераторов, индексов, stable claim IDs, CI для знаний, автоматических представлений, release/deploy процессов или специальной инфраструктуры.
+
+Если проекту позже понадобится что-то из этого, оно должно появляться из реальной потребности, а не потому, что было встроено в шаблон заранее.
+
+## Что не сохранять
+
+- полный чат;
+- внутренние рассуждения AI;
+- временный шум;
+- неподтверждённые предположения, выданные за факты;
+- документацию без будущей ценности;
+- копии уже существующего знания.
+
+Короткая формула проекта:
 
 ```text
-instruction → analysis → careful integration → updated document
+меньше восстановления контекста
+→ меньше повторной работы
+→ быстрее следующая задача
 ```
-
-If the new instruction materially changes the purpose or structure of the document, the document may evolve into a new version:
-
-```text
-instruction → analysis → document evolution (v2)
-```
-
-Do not create new versions without a reason. If the meaning can be integrated clearly, update the existing document.
