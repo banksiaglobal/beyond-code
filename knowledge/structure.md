@@ -1,37 +1,39 @@
-# Structure
+# Structure — Структура
 
-This file describes what exists in the system and how its parts are connected. It answers “what is connected to what” without replacing the description of business meaning or evidence.
+Этот файл отвечает на вопрос: **что существует в системе и как части связаны между собой?**
 
-## System boundaries
+Здесь хранится устойчивое описание устройства системы. Не смешивай его с объяснением бизнес-смысла или с доказательствами того, что вывод верен.
 
-<!-- What is inside the system under consideration, and what is outside it? -->
+## Границы системы
 
-Not identified yet.
+<!-- Что находится внутри рассматриваемой системы, а что снаружи? -->
 
-## Main parts
+Пока не определено.
 
-| Part | Responsibility | Connections |
+## Основные части
+
+| Часть | Ответственность | Связи |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Flows and interactions
+## Потоки и взаимодействия
 
-<!-- How do participants and parts of the system interact? Describe only the durable picture. -->
+<!-- Как взаимодействуют части системы и внешние участники? Описывай только устойчивую картину. -->
 
-Not documented yet.
+Пока не описано.
 
-## External dependencies
+## Внешние зависимости
 
-| Dependency | Purpose | Responsibility boundary |
+| Зависимость | Для чего нужна | Граница ответственности |
 |---|---|---|
-| Not identified yet | — | — |
+| Пока не определено | — | — |
 
-## Unknowns and contradictions
+## Неизвестное и противоречия
 
-- None yet.
+- Пока нет.
 
-## Related documents
+## Связанные документы
 
-- [Coherent business description](../BUSINESS.md)
-- [Meaning and business rules](meaning.md)
-- [Evidence and verification](evidence.md)
+- [Описание бизнеса](../BUSINESS.md)
+- [Meaning — смысл и правила](meaning.md)
+- [Evidence — подтверждения и проверки](evidence.md)
