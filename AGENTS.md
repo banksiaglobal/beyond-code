@@ -1,55 +1,57 @@
-# Instructions for Codex
+# Инструкции для AI
 
-This repository preserves both code and useful knowledge gained during software development.
+Этот репозиторий хранит не только код, но и полезные знания, которые появляются во время разработки.
 
-## Core principle
+## Главный принцип
 
-After every substantial task, evaluate two possible outcomes:
+После каждой существенной задачи оцени два возможных результата:
 
 ```text
 Code Delta
 Knowledge Delta
 ```
 
-`Code Delta` describes a change to the product. `Knowledge Delta` describes new durable understanding of the business or the system. A task may produce either outcome, both outcomes, or neither.
+- `Code Delta` — что изменилось в продукте.
+- `Knowledge Delta` — какое новое устойчивое понимание бизнеса или системы появилось.
 
-Do not preserve the full conversation. Preserve only knowledge that can help with future development, verification, investigation, or decision-making.
+Задача может дать один результат, оба или ни одного.
 
-## Where knowledge belongs
+Не сохраняй разговор целиком. Сохраняй только то, что поможет в будущей разработке, проверке, расследовании или принятии решений.
 
-- `BUSINESS.md` — the central, coherent, living description of the business.
-- `knowledge/structure.md` — what exists in the system and how its parts are connected.
-- `knowledge/meaning.md` — why parts of the system exist and which rules they implement.
-- `knowledge/evidence.md` — sources, observations, verification, and limitations of conclusions.
-- `tasks/` — concise records of substantial tasks based on `tasks/TASK-TEMPLATE.md`.
+## Три корзины знания
 
-## Update rules
+- `knowledge/structure.md` — **Structure**: что существует в системе и как части связаны между собой.
+- `knowledge/meaning.md` — **Meaning**: зачем это существует, какое поведение и какие правила реализует.
+- `knowledge/evidence.md` — **Evidence**: на чём основан вывод, где и как он был проверен, какие есть ограничения.
 
-1. Before starting work, read the knowledge relevant to the task.
-2. During the work, distinguish facts from hypotheses and verification in one environment from verification in another.
-3. After the work, determine whether a useful `Knowledge Delta` emerged.
-4. Update `BUSINESS.md` only when new durable business understanding emerges.
-5. Put system details in the appropriate representation: Structure, Meaning, or Evidence.
-6. Connect important conclusions to the evidence on which they are based.
-7. Clearly mark unknown facts, contradictions, disproved hypotheses, and verification limits.
-8. Respect human corrections to AI conclusions; do not hide disagreements with earlier conclusions.
-9. Avoid duplicating the same knowledge in multiple places; link to it instead.
+`BUSINESS.md` — целостное живое описание бизнеса. Обновляй его только тогда, когда появилось новое устойчивое понимание бизнеса.
 
-## Preparing a pull request
+## Как работать
 
-1. Review the implemented change and the results of any research.
-2. Decide whether durable knowledge emerged.
-3. First update `BUSINESS.md` and the relevant files in `knowledge/`.
-4. Then prepare the PR description using `.github/pull_request_template.md`.
+1. Перед задачей прочитай только релевантные знания.
+2. Во время работы отличай факты от гипотез и проверенное от предполагаемого.
+3. После работы оцени `Code Delta` и `Knowledge Delta`.
+4. Если появилось полезное устойчивое знание, сохрани его в подходящей корзине.
+5. Важные выводы связывай с подтверждающими их наблюдениями или проверками.
+6. Не дублируй один и тот же факт в нескольких местах. Лучше сослаться на него.
+7. Явно отмечай неизвестное, противоречия, опровергнутые гипотезы и границы проверки.
+8. Исправления человека имеют приоритет над предыдущими выводами AI.
 
-A PR is a concise summary, not the only place where knowledge is stored. Do not copy the full task trace, long logs, the full chat, or a detailed research narrative into it. If no durable knowledge emerged, say so directly. Claim only verification that was actually performed, and clearly identify unverified assumptions, risks, and questions that require a human decision.
+## Перед pull request
 
-## What not to add
+1. Проверь, что именно изменилось в коде.
+2. Определи, появилось ли новое устойчивое знание.
+3. Сначала обнови соответствующие knowledge-файлы.
+4. Затем подготовь описание PR.
 
-- the full chat or chain of thought;
-- temporary noise;
-- assumptions presented as verified facts;
-- documentation with no future value;
-- new tools or infrastructure created only to manage knowledge.
+PR — это краткое резюме изменения, а не единственное место хранения знаний.
 
-Keep the documents simple, concise, and consistent. If there is no `Knowledge Delta`, do not invent one.
+## Что не сохранять
+
+- полный чат или внутренние рассуждения;
+- временный шум;
+- предположения, выданные за факт;
+- документацию без будущей пользы;
+- знания, которые уже есть в другом месте.
+
+Если `Knowledge Delta` нет, не придумывай его.
